@@ -8,6 +8,8 @@ However, diagnosis often requires costly tests and medical expertise.
  This project solves the problem by building a **Machine Learning model** that predicts the likelihood of diabetes using basic medical attributes like **Glucose, Blood Pressure, BMI, Insulin, and Age**.  
 It empowers healthcare workers, students, and individuals to get quick predictions with high accuracy.
 
+
+Checkout: https://diabetes-predictions1.streamlit.app/
 ---
 
 ## 🚀 Project Overview  
